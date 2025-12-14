@@ -39,3 +39,4 @@ The deepfake detection model uses the InceptionResnetV1 architecture pretrained 
 The face detection is performed using the Haar Cascade classifier and the MTCNN face detector. You can explore other face detection methods to see how they perform in this context.
 
 The project is meant for educational and experimental purposes and should not be used for production-grade applications without further fine-tuning and validation.
+    e

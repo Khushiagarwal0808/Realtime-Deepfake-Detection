@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deepfake Detection Result</title>
+</head>
+<body>
+
+    <h2>Deepfake Detection Result</h2>
+
+    <div style="display:flex; gap:40px; align-items:flex-start;">
+
+        <!-- Video Section -->
+        <div>
+            <video width="400" controls autoplay>
+                <source src="{{ video_path }}" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <!-- Metrics Section -->
+        <div>
+            <p><strong>Final Result:</strong> {{ final_result }}</p>
+            <p><strong>Confidence:</strong> {{ confidence }}%</p>
+            <p><strong>Blink Count:</strong> {{ blink_count }}</p>
+            <p><strong>Micro-Expression Score:</strong> {{ motion_score }}</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
